@@ -163,3 +163,4 @@ e-planning.net, 79ded3cfca3d3b78, RESELLER, c1ba615865ed87b2
 e-planning.net, 6a7f877127485fdb, RESELLER, c1ba615865ed87b2
 stroeer.com, 17379, RESELLER
 voisetech.com, 1066, RESELLER
+vungle.com, 6b21d70ee6c1a0a1379fa894, DIRECT, c107d686becd2d77
